@@ -1,0 +1,12 @@
+C:\Users\Gauri\polygon-arbitrage-bot\target\debug\deps\rlp-43c017bd352c6b78.d: C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\lib.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\error.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\impls.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\rlpin.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\stream.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\traits.rs
+
+C:\Users\Gauri\polygon-arbitrage-bot\target\debug\deps\librlp-43c017bd352c6b78.rlib: C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\lib.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\error.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\impls.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\rlpin.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\stream.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\traits.rs
+
+C:\Users\Gauri\polygon-arbitrage-bot\target\debug\deps\librlp-43c017bd352c6b78.rmeta: C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\lib.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\error.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\impls.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\rlpin.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\stream.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\traits.rs
+
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\lib.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\error.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\impls.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\rlpin.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\stream.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rlp-0.5.2\src\traits.rs:

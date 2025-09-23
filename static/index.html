@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygon Arbitrage Bot Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔄 Polygon Arbitrage Bot Dashboard</h1>
+            <p>Real-time arbitrage opportunity detection on Polygon Network</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Opportunities</h3>
+                <span id="total-opportunities" class="stat-value">-</span>
+            </div>
+            <div class="stat-card">
+                <h3>Potential Profit</h3>
+                <span id="total-profit" class="stat-value">$0.00</span>
+            </div>
+            <div class="stat-card">
+                <h3>Status</h3>
+                <span id="bot-status" class="stat-value status-active">Active</span>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="opportunities-section">
+                <h2>Recent Arbitrage Opportunities</h2>
+                <div class="controls">
+                    <button id="refresh-btn" class="btn btn-primary">Refresh</button>
+                    <select id="limit-select" class="select">
+                        <option value="10">Last 10</option>
+                        <option value="25">Last 25</option>
+                        <option value="50" selected>Last 50</option>
+                        <option value="100">Last 100</option>
+                    </select>
+                </div>
+                <div id="opportunities-container">
+                    <div class="loading">Loading opportunities...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

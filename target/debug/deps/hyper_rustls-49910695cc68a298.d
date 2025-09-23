@@ -1,0 +1,11 @@
+C:\Users\Gauri\polygon-arbitrage-bot\target\debug\deps\hyper_rustls-49910695cc68a298.d: C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\lib.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\config.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\connector.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\connector\builder.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\stream.rs
+
+C:\Users\Gauri\polygon-arbitrage-bot\target\debug\deps\libhyper_rustls-49910695cc68a298.rlib: C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\lib.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\config.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\connector.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\connector\builder.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\stream.rs
+
+C:\Users\Gauri\polygon-arbitrage-bot\target\debug\deps\libhyper_rustls-49910695cc68a298.rmeta: C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\lib.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\config.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\connector.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\connector\builder.rs C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\stream.rs
+
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\lib.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\config.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\connector.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\connector\builder.rs:
+C:\Users\Gauri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hyper-rustls-0.24.2\src\stream.rs:
