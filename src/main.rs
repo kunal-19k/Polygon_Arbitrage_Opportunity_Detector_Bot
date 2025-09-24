@@ -59,8 +59,7 @@ async fn main() -> Result<()> {
         // Start detection loop
         let detection_handle = tokio::spawn(async move {
             detector.run().await;
-        });
-        
+        });  
         // Wait for both tasks
         tokio::try_join!(server_handle, detection_handle)?;
     } else {
@@ -69,3 +68,5 @@ async fn main() -> Result<()> {
     
     Ok(())
 }
+
+      
